@@ -6,6 +6,8 @@ Include la skill `revision-cost-check` e un calcolatore Python deterministico ut
 
 Includes the `revision-cost-check` skill and a deterministic Python calculator usable without an AI agent. The runtime has no external dependencies, accounts, network calls or telemetry. All example data is synthetic. Initial version **0.1.0**; it does not provide tax or accounting advice.
 
+[Prova rapida / Quick start](#prova-rapida--quick-start) · [Edizione completa / Full edition](#edizione-completa--full-edition)
+
 ## Prova rapida / Quick start
 
 Richiede Python **3.11+**. Esegui dalla radice del repository o dello ZIP sorgente estratto. Su alcuni sistemi usa `python3` oppure `py -3` al posto di `python`.
@@ -79,15 +81,15 @@ Lo script crea `dist/freelance-project-checks-0.1.0.zip` e il checksum SHA-256. 
 
 The script creates `dist/freelance-project-checks-0.1.0.zip` and a SHA-256 checksum. An explicit source allowlist includes code, tests, documentation, license and notices; it excludes working data and commercial runtimes. The package test extracts the ZIP and runs its calculator on synthetic input. CI is configured for Windows/Linux and Python 3.11/3.14; configuration is not a passing run. Initial local validation uses Python 3.14 on Windows; remote results appear in Actions after publication.
 
-## Gratuito e workflow più ampio / Free and broader workflow
+## Edizione completa / Full edition
 
-Questo progetto gratuito offre un controllo numerico completo: input normalizzato, scenari CSV e note brevi. Non impone limiti artificiali a giri, intervalli, valute coerenti o controlli. Le stesse operazioni aritmetiche sono disponibili qui senza acquisto.
+Il calcolatore gratuito mostra il costo delle revisioni in scenari CSV e note brevi. Nell’esempio, due giri aggiuntivi fanno scendere il compenso orario effettivo da 45 a 36 EUR/h.
 
-This free project provides a complete numeric check: normalized input, CSV scenarios and short notes. It places no artificial paywall on round counts, ranges, consistent currencies or validation. The same arithmetic is available here without a purchase.
+Se devi decidere cosa proporre al cliente, **Revision Budget Lab** esamina il brief e i vincoli forniti, confronta gli scenari con le tue soglie e prepara bozze per mantenere il perimetro, scambiare una voce o quotare il lavoro extra. [Vedi l’edizione completa a pagamento su Agensi](https://agensi.io/skills/revision-budget-lab-freelance-revision-cost-calculator)
 
-Se ti serve un workflow più ampio con revisione del brief e dei vincoli, scenari e bozze di opzioni da discutere con il cliente in tre artefatti coordinati, [Revision Budget Lab su Agensi](https://agensi.io/skills/revision-budget-lab-freelance-revision-cost-scenarios) è il prodotto separato dell'autore. La scheda risulta live/approved nella verifica del 23 ottobre 2026; disponibilità e condizioni possono cambiare. Questo repository non contiene la skill commerciale o le sue bozze. Il link è facoltativo: nessuna installazione o azione del calcolatore dipende da esso.
+The free calculator shows the cost of extra revisions through CSV scenarios and short notes. In the worked example, two extra rounds drop the effective hourly rate from EUR 45 to EUR 36.
 
-For a broader workflow with brief/constraint review, scenarios and draft client tradeoffs in three coordinated artifacts, [Revision Budget Lab on Agensi](https://agensi.io/skills/revision-budget-lab-freelance-revision-cost-scenarios) is the author's separate product. Its listing was verified live/approved on 23 October 2026; availability and terms may change. This repository does not contain the commercial skill or its drafts. The link is optional: installation and calculation do not depend on it.
+When you need to decide what to propose to a client, **Revision Budget Lab** reviews the brief and constraints you provide, compares scenarios against your thresholds, and drafts options for keeping scope, swapping a deliverable or quoting the extra work. [See the full paid edition on Agensi](https://agensi.io/skills/revision-budget-lab-freelance-revision-cost-calculator)
 
 ## Licenza e contributi / License and contributions
 
